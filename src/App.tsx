@@ -43,13 +43,13 @@ const projectSlots: ProjectSlot[] = [
     visual: 'NEON / 07 · RUN THE SKYLINE',
     previews: [
       {
-        src: '/project-neon-intro.webp',
+        src: './project-neon-intro.webp',
         alt: '霓虹天际线项目介绍网站预览',
         label: '项目介绍',
         href: 'https://neon-city-story.app.workbuddy.host/?sharecode=ALV45CQEM6',
       },
       {
-        src: '/project-neon-game.webp',
+        src: './project-neon-game.webp',
         alt: '霓虹天际线 WebGL 游戏网站预览',
         label: '游玩作品',
         href: 'https://asitakwa.github.io/-/',
@@ -59,33 +59,33 @@ const projectSlots: ProjectSlot[] = [
       { label: '项目介绍 ↗', href: 'https://neon-city-story.app.workbuddy.host/?sharecode=ALV45CQEM6' },
       { label: '游玩作品 ↗', href: 'https://asitakwa.github.io/-/' },
     ],
-    animation: '/project-neon-runner.webp',
+    animation: './project-neon-runner.webp',
   },
   {
     number: '02',
     title: 'Pawgo',
     note: '智能宠物项圈产品动效，展示不同配色、设备屏幕状态与灯光反馈。',
     visual: 'SMART PET COLLAR · PRODUCT LOOP',
-    coverVideo: '/project-pawgo.mp4',
-    coverPoster: '/project-pawgo-poster.webp',
+    coverVideo: './project-pawgo.mp4',
+    coverPoster: './project-pawgo-poster.webp',
     gallery: [
       {
-        src: '/pawgo-collar.webp',
+        src: './pawgo-collar.webp',
         alt: 'Pawgo 智能宠物项圈产品特写',
         caption: '产品特写 · 香槟色织带与 OLED 屏幕',
       },
       {
-        src: '/pawgo-wear.webp',
+        src: './pawgo-wear.webp',
         alt: '金毛犬佩戴 Pawgo 智能项圈',
         caption: '佩戴场景 · 全天候舒适贴合',
       },
       {
-        src: '/pawgo-app-use.webp',
+        src: './pawgo-app-use.webp',
         alt: '主人通过手机 App 查看 Pawgo 数据',
         caption: '手机应用 · 实时定位与健康数据',
       },
       {
-        src: '/pawgo-app-ui.webp',
+        src: './pawgo-app-ui.webp',
         alt: 'Pawgo 手机 App 界面展示',
         caption: 'App 界面 · 出行助手与行为记录',
       },
@@ -141,7 +141,7 @@ export default function App() {
         <div className="anim-line absolute inset-x-6 bottom-[5.5rem] z-10 h-0.5 bg-cream sm:inset-x-10 sm:bottom-28" />
 
         <img
-          src="/portrait.png"
+          src="./portrait.png"
           alt="Portrait"
           className="anim-rise-in pointer-events-none absolute inset-0 z-20 h-full w-full object-cover object-center sm:object-[center_10%]"
         />
